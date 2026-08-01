@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+node_modules/
+.expo/
+dsm-5.pdf
+.DS_Store
